@@ -6,8 +6,8 @@ update: "Sign-in and navigation are working normally."
 },
 {
 name: "Payments API",
-status: "Degraded",
-update: "Payment confirmations may take longer than usual."
+status: "Operational",
+update: "Payment confirmations are back to normal."
 },
 {
 name: "Notification Service",
